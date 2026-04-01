@@ -29,8 +29,8 @@ The dataset used in this project is obtained from Kaggle:
   * Ratings
   * Reviews
   * Price
-
-*(You can add the exact Kaggle link here if you have it)*
+## kaggle source link :
+https://www.kaggle.com/datasets/obaidhere/amazon-bestsellers-price-vs-user-rating-analysis
 
 ---
 
@@ -64,11 +64,7 @@ The dataset used in this project is obtained from Kaggle:
 
 ## 📷 Dashboard Preview
 
-*(Add screenshots after uploading to GitHub)*
-
-```md id="img001"
-![Dashboard Screenshot](images/dashboard.png)
-```
+<img width="1147" height="639" alt="Screenshot 2026-04-01 170925" src="https://github.com/user-attachments/assets/fcdd4b87-d13f-4f83-affc-600f1ef2f9c7" />
 
 ---
 
@@ -113,7 +109,7 @@ Feel free to fork this repository and contribute improvements!
 For queries or collaboration, feel free to connect!
 
 ---
-<img width="1147" height="639" alt="Screenshot 2026-04-01 170925" src="https://github.com/user-attachments/assets/fcdd4b87-d13f-4f83-affc-600f1ef2f9c7" />
 
+## Dataset
 <img width="266" height="432" alt="Screenshot 2026-04-01 172323" src="https://github.com/user-attachments/assets/d3e0328a-2d17-4e3c-8ad7-da6d19e0cf17" />
 
